@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#050103"/>
+      <stop offset="0.6" stop-color="#2a030a"/>
+      <stop offset="1" stop-color="#4a0610"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.4" cy="0.38" r="0.62">
+      <stop offset="0" stop-color="#ff8a66"/>
+      <stop offset="0.5" stop-color="#d8141c"/>
+      <stop offset="1" stop-color="#5a0208"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff2a1a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ff0000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#sky)"/>
+  <circle cx="256" cy="200" r="190" fill="url(#halo)"/>
+  <circle cx="256" cy="200" r="118" fill="url(#moon)"/>
+  <circle cx="220" cy="226" r="24" fill="#4a0006" opacity="0.35"/>
+  <circle cx="292" cy="164" r="15" fill="#4a0006" opacity="0.35"/>
+  <!-- torii gate -->
+  <g fill="#0a0204">
+    <path d="M70 118 Q256 146 442 118 L446 96 Q256 124 66 96 Z"/>
+    <rect x="96" y="150" width="320" height="20"/>
+    <rect x="128" y="112" width="26" height="400"/>
+    <rect x="358" y="112" width="26" height="400"/>
+  </g>
+  <!-- ground -->
+  <path d="M0 430 Q256 400 512 430 L512 512 L0 512 Z" fill="#050103"/>
+  <!-- ninja: scarf, body, legs, hood, glowing eyes, katana -->
+  <path d="M236 262 C206 258 176 274 142 268 C160 290 200 290 238 276 Z" fill="#e0101e"/>
+  <path d="M236 256 L282 256 L278 352 L240 352 Z" fill="#050103"/>
+  <path d="M246 350 L234 428 M272 350 L288 428" stroke="#050103" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="259" cy="226" r="34" fill="#050103"/>
+  <path d="M232 210 L194 186 L230 236 Z" fill="#050103"/>
+  <path d="M262 218 L290 214 L288 224 L263 226 Z" fill="#7fe6ff"/>
+  <path d="M300 280 L430 196" stroke="#ffd8d8" stroke-width="8" stroke-linecap="round"/>
+  <!-- blood drips from the moon's edge -->
+  <path d="M206 306 q4 22 0 34 q-4 -12 0 -34 Z M300 300 q5 30 0 44 q-5 -14 0 -44 Z" fill="#b3000c"/>
+</svg>
